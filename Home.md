@@ -1,1 +1,11 @@
-Welcome to the metacat wiki!
+
+## MetaCat
+
+Data Catalog designed for use with the [Rucio](https://rucio.cern.ch/) data management system
+
+* [Documentation](../blobs/main/docs/index.md)
+
+### Related Projects
+
+* [Data Dispatcher](https://github.com/fermitools/data_dispatcher) 
+* [Declad](https://github.com/fermitools/declad)
