@@ -1016,8 +1016,8 @@ save_as&nbsp;:&nbsp;str<br>
 add_to&nbsp;:&nbsp;str<br>
 &nbsp;&nbsp;&nbsp;&nbsp;namespace:name&nbsp;for&nbsp;an&nbsp;existing&nbsp;dataset&nbsp;to&nbsp;add&nbsp;found&nbsp;files&nbsp;to<br>
 summary&nbsp;:&nbsp;str&nbsp;or&nbsp;None<br>
-&nbsp;&nbsp;&nbsp;&nbsp;"count"&nbsp;-&nbsp;return&nbsp;file&nbsp;count&nbsp;only&nbsp;as&nbsp;int<br>
-&nbsp;&nbsp;&nbsp;&nbsp;"keys"&nbsp;-&nbsp;return&nbsp;list&nbsp;of&nbsp;all&nbsp;top&nbsp;level&nbsp;metadata&nbsp;keys&nbsp;for&nbsp;the&nbsp;selected&nbsp;files<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"count"&nbsp;-&nbsp;return a list with dict [{"count": nfiles, "total_size", nbytes}]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"keys"&nbsp;-&nbsp;return&nbsp;list of list &nbsp;of&nbsp;all&nbsp;top&nbsp;level&nbsp;metadata&nbsp;keys&nbsp;for&nbsp;the&nbsp;selected&nbsp;files<br>
 &nbsp;&nbsp;&nbsp;&nbsp;``summary``&nbsp;can&nbsp;not&nbsp;be&nbsp;used&nbsp;together&nbsp;with&nbsp;``save_as``&nbsp;or&nbsp;``add_to``<br>
 &nbsp;<br>
 Returns<br>
