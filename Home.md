@@ -3,7 +3,8 @@
 
 Data Catalog designed for use with the [Rucio](https://rucio.cern.ch/) data management system
 
-* [Documentation](../blob/main/docs/index.md)
+* [Documentation](https://fermitools.github.io/metacat/)
+
 
 ### Related Projects
 
