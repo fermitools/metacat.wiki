@@ -10,3 +10,7 @@ Data Catalog designed for use with the [Rucio](https://rucio.cern.ch/) data mana
 
 * [Data Dispatcher](https://github.com/fermitools/data_dispatcher) 
 * [Declad](https://github.com/fermitools/declad)
+
+## Links
+
+* CHEP 2021 [Presentation](https://videos.cern.ch/record/3008194)
